@@ -6,7 +6,26 @@ on:
       - master
 
 jobs:
+  biodata:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: biodata
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r biodata/requirements.txt
+      - run: python biodata/render.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: biodata
+          path: static/biodata.pdf
+          if-no-files-found: error
+          retention-days: 1
+
   build:
+    needs: biodata
     runs-on: ubuntu-latest
 
     strategy:
@@ -29,8 +48,14 @@ jobs:
           npm install
           npm install -g gatsby-cli@2.12.21
 
+      - uses: actions/download-artifact@v4
+        with:
+          name: biodata
+          path: static
       - name: Build with Gatsby
-        run: gatsby build
+        run: |
+          gatsby build
+          cmp static/biodata.pdf public/biodata.pdf
 
       # =================================
       #              Push

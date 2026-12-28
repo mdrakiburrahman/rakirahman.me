@@ -1,0 +1,89 @@
+<!doctype html>
+<meta charset="utf-8">
+<base href="$assets">
+<title>$name</title>
+<style>
+@page { size:A4; margin: 0 }
+* { box-sizing: border-box }
+body { margin: 0; width:900px; padding:22px 29px 0; background:white; color:#101010; font:15.5px/1.35 "Segoe UI",sans-serif }
+header, nav, footer, .social { display:flex; align-items:center }
+header {justify-content:space-between; padding-bottom:12px}
+header > img { width:139px; height:139px; border-radius:50%; object-fit:cover }
+.mark {height:15px;width:15px;object-fit:contain;vertical-align:-2px;margin-right:6px}
+.job .mark {margin-left:3px}
+h1,h2,p,dl,dd,ol {margin:0}
+h1,h2 {font-weight:600; font-size:24px;line-height:1.2}
+h1 { font-size:39px; letter-spacing:-1.1px; line-height:1.16 }
+.job {font-size:18px; margin:3px 0 5px; font-weight:600}
+nav {gap:23px;margin-top:13px}
+a {color:inherit;text-decoration:none}
+.social {gap:7px; font-size:14px; font-weight:600}
+.in { background:#101010; color:white; border-radius:2px; font-style:normal; font-size:15px; line-height:18px; text-align:center; width:18px }
+.yt {background:#101010; border-radius:4px; width:22px;height:15px; display:grid;place-items:center}
+.yt:before {content:""; border:4px solid transparent; border-left:6px solid white; margin-left:6px}
+section {border-block:1px solid #aaa; padding:10px 0}
+h2 {letter-spacing:-.6px; margin-bottom:6px}
+p {font-size:16.5px;line-height:1.36}
+strong {font-weight:600}
+main {display:grid; grid-template-columns: 304px 1fr; gap:21px; margin:12px 0}
+aside {border-right:1px solid #bbb; padding-right:16px; display:flex; flex-direction:column;justify-content:space-between}
+dl {display:grid;grid-template-columns:83px 1fr;row-gap:2px}
+aside > div:last-child dl {grid-template-columns:108px 1fr}
+dt {color:#484848}
+small {font-weight:600;font-size:11.5px;letter-spacing:1.8px;text-transform:uppercase;display:block;margin:10px 0 3px}
+.family {line-height:1.3}
+.family a {display:inline-flex;vertical-align:middle;margin-left:10px}
+b {font-weight:600}
+ol {padding:0;list-style:none; margin-top:10px}
+li {display:grid;grid-template-columns:99px 1fr;position:relative;line-height:1.22}
+time {font-size:14px;line-height:20px;color:#464646}
+li div {position:relative;padding:0 0 7px 15px}
+li:not(:last-child) div:after {content:"";position:absolute;left:0;top:10px;height:100%;border-left:1px solid #999}
+li div:before {content:"";position:absolute;left:-4px;top:6px;width:7px;height:7px;border:1px solid black;border-radius:50%;background:white;z-index:1}
+li:last-child div:before {background:black;box-shadow:0 0 0 3px #ddd}
+li:last-child div {padding-bottom:0}
+li a {font-size:14px;color:#363636}
+.school div {font-size:14px;line-height:20px}
+.tenure a {font-size:16px;font-weight:600;color:#101010}
+.promotion div {padding-bottom:6px;line-height:20px}
+.promotion:not(:last-child) div:before {width:5px;height:5px;left:-3px;top:7px}
+.promotion:last-child div {font-weight:600;padding-bottom:0}
+.seminars {border-top:1px solid #aaa; padding:9px 0 12px}
+.seminars a {display:flex;align-items:center;gap:8px;line-height:25px;font-size:15px}
+.seminars img {width:37px;height:21px;border-radius:2px}
+footer {gap:8px}
+figure {margin:0;min-width:0;flex:1}
+figure img {width:100%;object-fit:cover;height:171px;display:block}
+figure:nth-child(2) {flex:1.18}
+figure:last-child {flex:.91}
+figure:nth-child(2) img {object-position:50% 14%}
+figure:last-child img {object-position:50% 27%}
+figcaption {font-style:italic;font-size:14px;line-height:1.3;text-align:center;color:#474747;margin-top:6px}
+</style>
+<header>
+  <div><h1>$name</h1>
+  <div class="job">Principal Software Engineer · <a href="https://www.microsoft.com/en-ca/"><img class="mark" src="ms.png">Microsoft</a></div>
+  $location &nbsp; · &nbsp; <a href="tel:$tel">$phone (Mother cell)</a>
+  <nav>
+    <a class="social" href="$linkedin"><i class="in">in</i>LinkedIn $arrow</a>
+    <a class="social" href="$youtube"><i class="yt"></i>Tech YouTube Channel $arrow</a>
+  </nav></div>
+  <img src="portrait.jpg">
+</header>
+<section><h2>About me</h2><p>$about</p></section>
+<main>
+  <aside>
+    <div><h2>Personal details</h2>
+      <dl><dt>Born</dt><dd>$birthday</dd><dt>Height</dt><dd>$height</dd><dt>Weight</dt><dd>$weight</dd><dt>Faith</dt><dd>$faith</dd><dt>Hobbies</dt><dd>$hobbies</dd></dl>
+    </div>
+    <div class="family"><h2>Family</h2>
+      <small>Father</small><b>$father</b><br>$fatherDetails<br>$fatherDeath
+      <small>Mother</small><b>$mother</b><br>$motherDetails
+      <a class="social" href="$motherLink"><i class="in">in</i>LinkedIn $arrow</a>
+    </div>
+    <div><h2>Languages</h2><dl>$languages</dl></div>
+  </aside>
+  <article><h2>Education &amp; work</h2><ol>$timeline</ol></article>
+</main>
+<div class="seminars"><h2>YouTube Webinars</h2>$seminars</div>
+<footer>$photos</footer>

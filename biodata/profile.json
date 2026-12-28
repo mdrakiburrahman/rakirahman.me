@@ -1,0 +1,39 @@
+{
+  "name": "Mohammed Rakibur Rahman (Raki)",
+  "born": "1993-08-25",
+  "height": "5′11″",
+  "weight": "178 lbs",
+  "faith": "Sunni Muslim",
+  "location": "Toronto, Ontario, Canada",
+  "phone": "+1 416 691 9742",
+  "linkedin": "https://www.linkedin.com/in/mdrakiburrahman/",
+  "youtube": "https://www.youtube.com/channel/UCL2MnlXaD94Ey1RYwlZuTag/featured",
+  "about": "I’m extremely ambitious about my career in technology and strive to grow spiritually by following the Sunnah. Each year I try to take my mother for Umrah, a practice I hope to continue after marriage. I’d love to share my life and walk into Jannah with a modest Muslim woman who strongly follows the Sunnah, helps me grow spiritually and strengthen my Imaan, and raises our future children with me to be high-achieving Muslims who excel in the Dunya and the Akhirah. I’m open to any Sunni cultural background (e.g. South Asian, Middle Eastern/African and anything else) as long as we share core family values and can communicate well.",
+  "hobbies": "Fitness, Podcasts, Tafsir/Exegesis",
+  "languages": [["English", "Fluent"], ["Bangla", "Fluent"], ["Hindi / Urdu", "Conversational"], ["Arabic", "Slowly learning"]],
+  "captions": ["2026 - Toronto, Ontario", "2026 - Medina, Masjid An-Nabawi", "2024 - Medina, Mount Uhud"],
+  "seminars": [
+    ["Demo of live petabyte query on Fabric Data Warehouse", "7Zf60X8aURk"],
+    ["Get Started Fast with Fabric Jumpstart", "Yoqd1IuJV10"],
+    ["The AI-native Data Engineer", "6HWpTz7VXsE"],
+    ["Fabric Data Engineering featuring dbt", "oESF5zYTOrk"]
+  ],
+  "father": "Mohammed Mujibur Rahman",
+  "fatherDetails": "Retired Major, Bangladesh Army",
+  "fatherDeath": "Passed away in 2019",
+  "mother": "Wahida Irene Akhter",
+  "motherDetails": "IT consulting",
+  "motherLink": "https://ca.linkedin.com/in/irene-wahida-1000001",
+  "timeline": [
+    ["~2003–05", "Elementary school", "Sprucecourt Public School, Toronto", "https://www.google.com/maps/search/?api=1&query=Sprucecourt+Public+School+Toronto", ""],
+    ["~2005–08", "Junior high", "Lord Dufferin Public School, Toronto", "https://www.google.com/maps/search/?api=1&query=Lord+Dufferin+Public+School+Toronto", ""],
+    ["2008–11", "IB programme", "Sir Winston Churchill High School, Calgary", "https://sirwinstonchurchill.cbe.ab.ca/", ""],
+    ["2011–16", "Bachelor’s in Aerospace Engineering (EngSci)", "University of Toronto, St. George Campus", "https://engsci.utoronto.ca/program/what-is-engsci/", "uoft.png"],
+    ["2013", "Software Engineer", "U of T Institute for Aerospace Studies, Toronto", "https://www.utias.utoronto.ca/", "utias.png"],
+    ["2014–15", "Software Engineer", "Mancor Industries, Canada", "https://www.mancor.com/", "mancor.png"],
+    ["2016", "Consultant, Cloud Infrastructure", "Accenture, Canada", "https://www.accenture.com/ca-en", "ac.png"],
+    ["", "Solution Architect, Big Data", "Slalom, Canada", "https://www.slalom.com/", "www.slalom.com.png"],
+    ["2020", "Solution Architect, Big Data", "Microsoft, Canada", "https://azure.microsoft.com/", "ms.png"],
+    ["2022–present", ["Software Engineer", "Software Engineer II", "Senior Software Engineer", "Principal Software Engineer"], "Microsoft, Toronto", "https://www.microsoft.com/en-ca/", "ms.png"]
+  ]
+}
