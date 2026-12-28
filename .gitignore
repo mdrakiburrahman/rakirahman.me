@@ -58,6 +58,7 @@ typings/
 # gatsby files
 .cache/
 public
+static/biodata.pdf
 
 # Mac files
 .DS_Store

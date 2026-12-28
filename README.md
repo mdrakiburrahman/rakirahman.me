@@ -18,6 +18,23 @@ My personal blog running on Gatsby.
 
 See [doc](contrib/README.md).
 
+## Biodata
+
+Edit `biodata/profile.json` for the public profile, `biodata/template.html`
+for layout, and `biodata/assets/` for photos, site icons and video thumbnails.
+Only use images intended for public release, with private metadata removed.
+On Windows with Python 3.12 and Edge, run:
+
+```powershell
+python -m pip install -r biodata\requirements.txt
+python biodata\render.py
+```
+
+The renderer uses Windows' installed Segoe UI, computes completed years as of
+the build date in Toronto, and checks the page count, images and links.
+CI regenerates `static/biodata.pdf` before each production Gatsby build and
+checks that `public/biodata.pdf` matches. Do not commit the generated PDF.
+
 ## CI/CD
 
 Pushing code into this repository triggers two GitHub Actions:
